@@ -1,9 +1,13 @@
 <!-- Theme main CSS -->
-<link rel="stylesheet" href="{{ "css/gradient-flow.css" | relLangURL }}">
+{{ with resources.Get "css/gradient-flow.css" | fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}">
+{{ end }}
 
 {{ $customCSS := .Site.Params.customCSS }}
 {{ range $customCSS }}
-    <link rel="stylesheet" href="{{ . | relLangURL }}">
+    {{ with resources.Get (strings.TrimPrefix "/" .) | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}">
+    {{ end }}
 {{ end }}
 
 {{ $customJS := .Site.Params.customJS }}
