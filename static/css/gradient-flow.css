@@ -675,7 +675,7 @@ body {
 .post-content ol li a:hover {
     background: rgba(88, 166, 255, 0.15);
     color: var(--primary-color);
-    text-decoration-color: var(--tertiary-color);
+    text-decoration-color: var(--primary-color);
     transform: translateY(-1px);
     box-shadow: 0 2px 8px rgba(88, 166, 255, 0.2);
     border-color: var(--primary-color);
@@ -688,14 +688,6 @@ body {
 .post-content ol ul {
     margin-top: 0.5rem;
     margin-bottom: 0.5rem;
-}
-
-.post-content ul li::before {
-    color: var(--tertiary-color);
-}
-
-.post-content ol li::marker {
-    color: var(--tertiary-color);
 }
 
 /* Tables */
@@ -928,32 +920,47 @@ body {
     padding: 1.5rem;
     overflow-x: auto;
     margin: 1.5rem 0;
+    line-height: 1.4;
 }
 
 .post-content pre code {
     background: none;
     padding: 0;
     color: var(--text-color);
+    box-shadow: none;
+    border-radius: 0;
 }
 
 .post-content h2 {
     font-size: 1.6rem;
-    margin: 2.5rem 0 1rem 0;
+    margin: 2.5rem 0 1.1rem 0;
     color: var(--text-color);
-    font-weight: 300;
-    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+    font-weight: 600;
+    padding: 0.7rem 1rem;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--card-border);
     border-left: 4px solid var(--primary-color);
-    padding-left: 1rem;
+    border-radius: 8px;
 }
 
 .post-content h3 {
-    font-size: 1.3rem;
-    margin: 2rem 0 0.8rem 0;
+    font-size: 1.2rem;
+    margin: 2rem 0 0.9rem 0;
     color: var(--text-color);
-    font-weight: 300;
-    background: rgba(255, 255, 255, 0.1);
-    padding: 0.5rem 0.75rem;
-    border-radius: 4px;
+    font-weight: 600;
+    padding: 0.5rem 0.85rem;
+    background: rgba(255, 255, 255, 0.04);
+    border-left: 3px solid var(--primary-color);
+    border-radius: 6px;
+}
+
+.post-content h4 {
+    font-size: 1.1rem;
+    margin: 1.75rem 0 0.75rem 0;
+    color: var(--text-color);
+    font-weight: 600;
+    padding-left: 0.75rem;
+    border-left: 2px solid var(--primary-color);
 }
 
 /* Related Posts */
